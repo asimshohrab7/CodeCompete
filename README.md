@@ -5,7 +5,7 @@
 ## 📃 Description
 CodeCompete is an innovative web application designed for competitive programmers who want to improve their skills, compete with friends, and track their rankings. 
 
-**Live Link** - https://code-compete-v.vercel.app/
+
 
 ### 🌟 Features:
 - **Topic-wise contests** 🏆 – Users can participate in topic-specific coding contests and track their ranks.
@@ -80,7 +80,9 @@ Let's build something amazing together! 💻✨
 
 ### 📬 Contact
 If you have any questions or suggestions, feel free to reach out!
+email-asimsohrab7@gmail.com
 
 ---
 
 ⭐ **Don't forget to give this repo a star if you like the project!** ⭐
+
